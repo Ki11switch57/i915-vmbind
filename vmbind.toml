@@ -101,3 +101,21 @@ kernelversion = "7.4.0-rc2"
 source = "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git@ee83899302a0"
 kver = '^7\.4\.0-rc2.*$'
 headers = []
+
+[[targets]]
+id = "6.18.66"
+line = "6.18"
+flavour = "vanilla"
+kernelversion = "6.18.66"
+source = "6.18.66"
+kver = '^6\.18\.66([-.+].*)?$'
+headers = []
+
+[[targets]]
+id = "7.3.7"
+line = "7.3"
+flavour = "vanilla"
+kernelversion = "7.3.7"
+source = "7.3.7"
+kver = '^7\.3\.7([-.+].*)?$'
+headers = []
